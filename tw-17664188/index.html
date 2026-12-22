@@ -3,102 +3,113 @@
 <meta name="robots" content="noindex, nofollow">
 <title>BravoPlay · One-tap game · TW 17664188</title>
 <style>
-:root { --fg:#141a21; --mut:#5d6775; --line:#e3e7ec; --soft:#f4f6f8; --g:#0b3d2c; --dot:#0f7a4f; --gt:#0f7a4f; --blue:#1d5fd1; --r:16px; }
+:root { --fg:#0f1c22; --mut:#46565f; --line:#e1e6ea; --bg:#eef2f4; --g:#12805c; --amb:#b4540a; --blue:#1d5fd1; }
 * { box-sizing:border-box; }
-html { -webkit-text-size-adjust:100%; }
-body { margin:0; font:16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; color:var(--fg); background:#fff; }
+html { -webkit-text-size-adjust:100%; scroll-behavior:smooth; }
+body { margin:0; font:16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; color:var(--fg); background:var(--bg); }
 html[lang=ru] .en, html[lang=en] .ru { display:none !important; }
-.wrap { max-width:1160px; margin:0 auto; padding:32px 20px 64px; }
-header { display:grid; grid-template-columns:1fr auto; gap:8px 16px; align-items:start; }
-header .sub { grid-column:1/-1; }
-h1 { font-size:36px; line-height:1.15; margin:0; letter-spacing:-.02em; }
-.sub { margin:0; font-size:18px; max-width:820px; color:var(--mut); }
-.lang { flex:none; display:inline-flex; border:1px solid var(--line); border-radius:999px; padding:4px; background:var(--soft); }
-.lang button { border:0; background:none; font:600 14px/1 inherit; font-family:inherit; padding:8px 14px; border-radius:999px; cursor:pointer; color:var(--mut); }
-.lang button[aria-pressed=true] { background:#fff; color:var(--fg); box-shadow:0 1px 3px rgba(0,0,0,.12); }
-h2 { font-size:24px; line-height:1.25; margin:0 0 8px; letter-spacing:-.01em; }
-h3 { font-size:18px; line-height:1.3; margin:0 0 4px; }
-figure { margin:0; min-width:0; }
-img { width:100%; height:auto; display:block; border-radius:14px; }
+.wrap { max-width:1200px; margin:0 auto; padding:48px 24px 64px; }
+h1, h2, h3, p, ol, ul { margin:0; padding:0; }
+ol, ul { list-style:none; }
+b { font-weight:600; }
+p { color:var(--mut); }
 a { color:var(--blue); }
-.chip { display:inline-block; font-size:14px; line-height:20px; font-weight:600; padding:4px 12px; border-radius:999px; margin-bottom:12px; }
-.chip.was { background:#eef1f4; color:var(--mut); }
-.chip.now { background:var(--g); color:#d9fbe9; }
-.chip.gap { margin-top:24px; }
-.flow { position:relative; display:grid; grid-template-columns:repeat(3,1fr); gap:56px; align-items:end; margin-top:32px; }
-.arrow { position:absolute; width:56px; left:calc((100% - 112px) / 3 * 2 + 56px); top:calc(50% + 8px); text-align:center; font-size:32px; line-height:1; color:var(--dot); }
-.flow figure:last-child img { outline:3px solid var(--dot); outline-offset:3px; }
-.mk { position:relative; }
-.dot { display:inline-flex; width:28px; height:28px; align-items:center; justify-content:center; border-radius:50%; background:var(--dot); color:#fff; font:700 14px/1 inherit; font-family:inherit; font-style:normal; flex:none; }
-.mk .dot { position:absolute; transform:translate(-50%,-50%); box-shadow:0 0 0 2px #fff; pointer-events:none; }
-.legend { list-style:none; margin:32px 0 0; padding:0; display:grid; grid-template-columns:repeat(4,1fr); gap:24px; }
-.legend li { display:flex; gap:12px; }
-.legend p { margin:4px 0 0; color:var(--mut); font-size:15px; }
-.block { margin-top:56px; }
-.three { display:grid; grid-template-columns:repeat(3,1fr); gap:56px; }
-.cap { margin:0 0 12px; color:var(--mut); font-size:15px; min-height:45px; }
-.lead { margin:0 0 16px; color:var(--mut); }
-.box { padding:24px; border-radius:var(--r); background:var(--soft); }
-.ask ul { list-style:none; margin:16px 0 0; padding:0; display:grid; gap:12px; font-size:17px; }
-.ask li { position:relative; padding-left:36px; }
-.ask li::before { content:""; position:absolute; left:0; top:2px; width:20px; height:20px; border:2px solid var(--dot); border-radius:6px; background:#fff; }
-.links { margin-top:24px; display:flex; flex-wrap:wrap; gap:12px 20px; }
+img { width:100%; height:auto; display:block; border-radius:16px; }
+header { display:grid; grid-template-columns:1fr auto; gap:12px 24px; align-items:start; margin-bottom:32px; }
+h1 { font-size:44px; line-height:1.15; letter-spacing:-.02em; font-weight:650; }
+.sub { grid-column:1/-1; font-size:20px; max-width:760px; }
+nav { grid-column:1/-1; display:flex; flex-wrap:wrap; gap:8px; margin-top:8px; }
+nav a { padding:10px 16px; border-radius:999px; background:#fff; color:var(--fg); text-decoration:none; font-weight:600; font-size:15px; }
+nav .ask-link { background:var(--g); color:#fff; }
+nav a:hover { background:var(--fg); color:#fff; }
+.lang { display:inline-flex; border-radius:999px; padding:4px; background:#fff; }
+.lang button { border:0; background:none; font:600 14px/1 inherit; font-family:inherit; padding:10px 14px; border-radius:999px; cursor:pointer; color:var(--mut); }
+.lang button[aria-pressed=true] { background:var(--fg); color:#fff; }
+section { background:#fff; border-radius:28px; padding:48px; margin-top:24px; scroll-margin-top:16px; }
+h2 { font-size:30px; line-height:1.25; letter-spacing:-.01em; font-weight:650; }
+section > p { font-size:18px; margin-top:4px; }
+h3 { font-size:22px; line-height:1.3; margin:40px 0 20px; font-weight:650; }
+.rows { margin-top:28px; }
+.rows li { display:grid; grid-template-columns:176px minmax(0,560px) 1fr; gap:32px; align-items:center; padding:14px 20px; border-radius:20px; }
+.lab b { font-size:19px; line-height:1.35; display:block; }
+.rem b { font-size:17px; }
+.rows .best { background:#e3f4ec; margin-top:12px; padding-top:20px; padding-bottom:20px; }
+.best .lab b { color:var(--g); }
+.went { display:grid; grid-template-columns:repeat(3,1fr); gap:32px; }
+.went li > div { display:flex; gap:12px; margin-top:16px; }
+.dot { flex:none; display:inline-flex; width:28px; height:28px; align-items:center; justify-content:center; border-radius:50%; background:var(--amb); color:#fff; font:700 14px/1 inherit; font-family:inherit; font-style:normal; }
+.desk { display:grid; grid-template-columns:2.159fr 1fr; gap:32px; margin-top:28px; }
+.desk a { min-width:0; }
+.notes { display:grid; grid-template-columns:repeat(3,1fr); gap:32px; margin-top:24px; }
+.notes b { font-size:17px; }
+.ask { margin-top:16px; }
+.ask li { position:relative; display:grid; grid-template-columns:1fr 1fr; gap:4px 32px; padding:18px 0 18px 40px; font-size:18px; color:var(--mut); }
+.ask li + li { border-top:1px solid var(--line); }
+.ask b { color:var(--fg); }
+.ask li::before { content:""; position:absolute; left:0; top:21px; width:20px; height:20px; border:2px solid var(--g); border-radius:6px; }
 details { border-top:1px solid var(--line); }
-details:last-child { border-bottom:1px solid var(--line); }
+h2 + details { margin-top:20px; }
 summary { cursor:pointer; padding:16px 0; font-weight:600; font-size:17px; }
 .in { padding:8px 0 32px; }
 .in p { max-width:720px; margin:12px 0; }
 .in p.sp, .sp { margin-top:24px; }
+figure { margin:0; min-width:0; }
+figcaption { color:var(--mut); font-size:15px; margin-top:8px; }
+.chip { display:inline-block; font-size:14px; line-height:20px; font-weight:600; padding:4px 12px; border-radius:999px; margin-bottom:12px; }
+.chip.was { background:var(--bg); color:var(--mut); }
+.chip.now { background:var(--g); color:#fff; }
 .row { display:flex; flex-wrap:wrap; gap:20px; align-items:flex-start; }
 .phones figure { width:260px; }
-.three-f figure { width:340px; }
+.three-f figure { width:320px; }
 .five figure { width:200px; }
-.half { max-width:720px; }
-.narrow2 { max-width:480px; }
-.two { display:grid; grid-template-columns:1fr 1fr; gap:56px; }
-.narrow { max-width:360px; }
-figcaption { color:var(--mut); font-size:15px; margin-top:8px; }
 .chain { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
-.chain b { font-weight:600; padding:8px 12px; border-radius:10px; background:var(--soft); }
+.chain b { padding:8px 12px; border-radius:10px; background:var(--bg); }
 .chain i { font-style:normal; color:var(--mut); }
-.q { margin:0; padding-left:20px; }
+.q { list-style:decimal; padding-left:20px; }
 .q li { margin:12px 0; }
-.ans { color:var(--gt); margin-top:4px; }
-.meta { color:var(--mut); font-size:14px; margin-top:24px; }
-@media (max-width:1100px) {
-  .three, .two { gap:56px 32px; }
-  h3 { font-size:16px; }
-  .cap { font-size:14px; }
-  .mk .dot { width:20px; height:20px; font-size:12px; }
+.ans { color:var(--g); margin-top:4px; }
+footer { display:flex; flex-wrap:wrap; gap:8px 24px; margin-top:32px; color:var(--mut); font-size:15px; }
+@media (max-width:1000px) {
+  section { padding:32px; }
+  .rows li { grid-template-columns:120px minmax(0,1fr) 180px; gap:20px; padding-left:12px; padding-right:12px; }
+  .went, .notes, .desk { gap:20px; }
 }
-@media (max-width:860px) {
-  h1 { font-size:28px; }
-  .sub { font-size:16px; }
-  .mk .dot { width:24px; height:24px; font-size:13px; }
-  .flow, .three { grid-template-columns:1fr; max-width:400px; }
-  .two { grid-template-columns:1fr; }
-  .flow, .three, .two { gap:20px; }
-  .arrow { position:static; width:auto; transform:rotate(90deg); }
-  .legend { grid-template-columns:1fr; gap:16px; }
-  .cap { min-height:0; }
-  .phones figure { width:calc(50% - 10px); }
-  .three-f figure { width:100%; max-width:400px; }
-  .five figure { width:calc(50% - 10px); }
+@media (max-width:760px) {
+  .wrap { padding:24px 12px 48px; }
+  header { padding:0 8px; margin-bottom:24px; }
+  h1 { font-size:30px; }
+  .sub { font-size:17px; }
+  nav a { padding:10px 14px; font-size:14px; }
+  section { padding:24px 16px; border-radius:22px; margin-top:16px; }
+  h2 { font-size:23px; }
+  section > p { font-size:16px; }
+  h3 { font-size:19px; margin:32px 0 16px; }
+  .rows { margin-top:12px; }
+  .rows li { grid-template-columns:1fr; gap:10px; padding:16px 0; }
+  .lab { display:flex; gap:8px; align-items:baseline; }
+  .lab b { font-size:18px; }
+  .rows .best { margin:8px -8px 0; padding:16px 8px; }
+  .went, .notes { grid-template-columns:1fr; gap:24px; }
+  .notes { gap:16px; }
+  .desk { grid-template-columns:1fr; }
+  .ask li { grid-template-columns:1fr; font-size:17px; }
+  .phones figure, .five figure { width:calc(50% - 10px); }
+  .three-f figure { width:100%; }
 }
 </style></head><body><div class="wrap">
 <header>
   <h1><span class="ru">Игра в один тап</span><span class="en">One-tap game</span></h1>
   <div class="lang" role="group" aria-label="Language"><button type="button" data-l="ru">RU</button><button type="button" data-l="en">EN</button></div>
-  <p class="ru sub">На телефоне игра встаёт в центр текущего меню, на десктопе карточкой в углу. Большая переработка не нужна.</p><p class="en sub">On the phone the game takes the middle of the current menu, on desktop it is a card in the corner. No big redesign.</p>
+  <p class="ru sub">Одна игра всегда под рукой: на телефоне в центре нижнего меню, на десктопе карточкой в углу.</p><p class="en sub">One game always at hand: in the middle of the bottom menu on the phone, a card in the corner on desktop.</p>
+  <nav><a href="#phone"><span class="ru">Телефон</span><span class="en">Phone</span></a><a href="#desktop"><span class="ru">Десктоп</span><span class="en">Desktop</span></a><a class="ask-link" href="#approve"><span class="ru">Нужно согласовать: 3</span><span class="en">To approve: 3</span></a></nav>
 </header>
-<div class="flow"><figure><span class="chip was"><span class="ru">Сейчас · гость</span><span class="en">Today · guest</span></span><div class="mk"><a href="img/s-now-guest.webp" target="_blank"><img src="img/s-now-guest.webp" alt="Today · guest" width="720" height="520"></a><i class="dot" style="left:46.1%;top:75.4%">2</i><i class="dot" style="left:94.4%;top:78.5%">3</i></div></figure><figure><span class="chip was"><span class="ru">Сейчас · игрок</span><span class="en">Today · logged in</span></span><div class="mk"><a href="img/s-now-player.webp" target="_blank"><img src="img/s-now-player.webp" alt="Today · logged in" width="720" height="520"></a><i class="dot" style="left:37.2%;top:75.4%">2</i><i class="dot" style="left:94.4%;top:73.8%">4</i></div></figure><div class="arrow" aria-hidden="true">→</div><figure><span class="chip now"><span class="ru">Предлагаю · гость и игрок</span><span class="en">Proposal · guest and player</span></span><div class="mk"><a href="img/s-new.webp" target="_blank"><img src="img/s-new.webp" alt="Proposal · guest and player" width="720" height="520"></a><i class="dot" style="left:57.8%;top:66.9%">1</i><i class="dot" style="left:94.4%;top:75.4%">4</i></div></figure></div>
-<ol class="legend"><li><i class="dot">1</i><div><b><span class="ru">Игра в центре</span><span class="en">The game in the middle</span></b><p class="ru">Вдвое крупнее соседей, место одно для всех.</p><p class="en">Twice as large as its neighbours, the same place for everyone.</p></div></li><li><i class="dot">2</i><div><b><span class="ru">Search уходит</span><span class="en">Search leaves</span></b><p class="ru">Он первый в выезжающем меню.</p><p class="en">It is first in the slide-out menu.</p></div></li><li><i class="dot">3</i><div><b><span class="ru">Sign In уходит</span><span class="en">Sign In leaves</span></b><p class="ru">Он будет в шапке, рядом с Sign Up.</p><p class="en">It moves to the header, next to Sign Up.</p></div></li><li><i class="dot">4</i><div><b><span class="ru">Аватар стал пунктом</span><span class="en">The avatar becomes an item</span></b><p class="ru">Обычная иконка Profile, как Slots и My Bonus.</p><p class="en">An ordinary Profile icon, like Slots and My Bonus.</p></div></li></ol>
-<div class="block"><div class="three"><figure><h3><span class="ru">Почему нельзя просто добавить</span><span class="en">Why not just add it</span></h3><p class="ru cap">Шесть пунктов: подписи почти касаются.</p><p class="en cap">Six items: the labels almost touch.</p><div class="mk"><a href="img/s-just-add.webp" target="_blank"><img src="img/s-just-add.webp" alt="Why not just add it" width="720" height="520"></a></div></figure><figure><h3><span class="ru">Где теперь Search</span><span class="en">Where Search is now</span></h3><p class="ru cap">Первое поле в меню. На телефоне его нужно включить.</p><p class="en cap">First field of the menu. It has to be switched on for phones.</p><div class="mk"><a href="img/s-search.webp" target="_blank"><img src="img/s-search.webp" alt="Where Search is now" width="720" height="520"></a><i class="dot" style="left:63.3%;top:30.8%">2</i></div></figure><figure><h3><span class="ru">Где теперь Sign In</span><span class="en">Where Sign In is now</span></h3><p class="ru cap">В шапке. Кнопку нужно добавить.</p><p class="en cap">In the header. The button has to be added.</p><div class="mk"><a href="img/s-signin.webp" target="_blank"><img src="img/s-signin.webp" alt="Where Sign In is now" width="720" height="520"></a><i class="dot" style="left:47.5%;top:6.2%">3</i></div></figure></div></div>
-<div class="block deskwrap"><h2><span class="ru">Десктоп: карточка в углу</span><span class="en">Desktop: a card in the corner</span></h2><p class="lead"><span class="ru">На всех страницах. Шапку не трогаем. Чат остаётся под карточкой.</span><span class="en">On every page. The header stays as it is. The chat stays under the card.</span></p><div class="three"><figure><span class="chip now"><span class="ru">Крупно</span><span class="en">Close-up</span></span><a href="img/s-desk-card.webp" target="_blank"><img src="img/s-desk-card.webp" alt="Close-up" width="960" height="600"></a></figure><figure><span class="chip now"><span class="ru">All Games · игрок</span><span class="en">All Games · logged in</span></span><a href="img/14-desktop-card-games.webp" target="_blank"><img src="img/14-desktop-card-games.webp" alt="All Games · logged in" width="2200" height="1375"></a></figure><figure><span class="chip now"><span class="ru">Главная · гость</span><span class="en">Homepage · guest</span></span><a href="img/15-desktop-card-home.webp" target="_blank"><img src="img/15-desktop-card-home.webp" alt="Homepage · guest" width="2200" height="1375"></a></figure></div></div>
-<div class="block"><div class="box ask"><h2><span class="ru">Что согласовать</span><span class="en">To approve</span></h2><ul><li><span class="ru">Search и Sign In уходят из нижнего меню. В задаче сказано, что все пункты остаются.</span><span class="en">Search and Sign In leave the bottom menu. The task says all items stay.</span></li><li><span class="ru">Гость тоже видит My Bonus и Profile. Они открывают вход.</span><span class="en">A guest sees My Bonus and Profile too. They open sign-in.</span></li><li><span class="ru">На десктопе игра стоит карточкой в правом нижнем углу, на всех страницах.</span><span class="en">On desktop the game is a card in the bottom right corner, on every page.</span></li></ul></div></div>
-<div class="links"><a href="https://www.figma.com/design/SqBmJEBJKb2m9ztCcdiokY?node-id=38-2">Figma</a><a href="https://digiprojectteam.eu.teamwork.com/app/tasks/17664188"><span class="ru">Задача в Teamwork</span><span class="en">Teamwork task</span></a></div>
-<div class="block"><h2><span class="ru">Подробности</span><span class="en">Details</span></h2><details><summary><span class="ru">Экраны телефона целиком</span><span class="en">Full phone screens</span></summary><div class="in"><div class="row phones"><figure><span class="chip was"><span class="ru">Гость</span><span class="en">Guest</span></span><a href="img/03-phone-guest.webp" target="_blank"><img src="img/03-phone-guest.webp" alt="Guest" width="720" height="1440"></a></figure><figure><span class="chip was"><span class="ru">Игрок</span><span class="en">Logged in</span></span><a href="img/04-phone-loggedin.webp" target="_blank"><img src="img/04-phone-loggedin.webp" alt="Logged in" width="720" height="1440"></a></figure></div></div></details><details><summary><span class="ru">Как ещё можно показать игру в меню</span><span class="en">Other ways to show the game in the menu</span></summary><div class="in"><div class="row three-f"><figure><span class="chip now"><span class="ru">Круг над меню · предлагаю</span><span class="en">Circle over the bar · proposed</span></span><a href="img/02-options-1.webp" target="_blank"><img src="img/02-options-1.webp" alt="Circle over the bar · proposed" width="720" height="360"></a><figcaption><span class="ru">Крупно, лицо героя видно сразу.</span><span class="en">Large, the hero’s face reads at once.</span></figcaption></figure><figure><span class="chip was"><span class="ru">Плитка обложки</span><span class="en">Cover tile</span></span><a href="img/02-options-2.webp" target="_blank"><img src="img/02-options-2.webp" alt="Cover tile" width="720" height="360"></a><figcaption><span class="ru">Название превращается в шум, меню тяжелее.</span><span class="en">The title turns into noise and the bar gets heavier.</span></figcaption></figure><figure><span class="chip was"><span class="ru">Внутри меню</span><span class="en">Inside the bar</span></span><a href="img/02-options-3.webp" target="_blank"><img src="img/02-options-3.webp" alt="Inside the bar" width="720" height="360"></a><figcaption><span class="ru">Игра теряется, нет места для подписи.</span><span class="en">The game gets lost, no room for a label.</span></figcaption></figure></div></div></details><details><summary><span class="ru">Десктоп: карточка крупно и её состояния</span><span class="en">Desktop: the card enlarged and its states</span></summary><div class="in"><div class="narrow2"><a href="img/14c-desktop-card-crop.webp" target="_blank"><img src="img/14c-desktop-card-crop.webp" alt="Corner card, enlarged" width="960" height="960"></a></div><div class="sp"><a href="img/16-desktop-card-states.webp" target="_blank"><img src="img/16-desktop-card-states.webp" alt="Corner card states" width="2200" height="1636"></a></div></div></details><details><summary><span class="ru">Кто какую игру видит и что делает нажатие</span><span class="en">Who sees which game and what a tap does</span></summary><div class="in"><div class="chain"><b><span class="ru">Тег игрока</span><span class="en">Player tag</span></b><i>→</i><b><span class="ru">Лендинг</span><span class="en">Landing page</span></b><i>→</i><b><span class="ru">ГЕО</span><span class="en">GEO</span></b><i>→</i><b><span class="ru">Игра по умолчанию</span><span class="en">Default game</span></b></div><p class="ru">Берём первое совпадение, доступное посетителю. Игры и правила задаёт менеджер. Если недоступна и игра по умолчанию, ставим самую популярную.</p><p class="en">The first match available to the visitor wins. A manager sets the games and the rules. If the default game is unavailable too, the most popular one is shown.</p><p class="ru"><b>Игрок:</b> игра на реальные деньги. <b>Гость:</b> демо, а если демо нет, регистрация и потом та же игра.</p><p class="en"><b>Logged in:</b> the game for real money. <b>Guest:</b> the demo; with no demo, sign-up and then the same game.</p></div></details><details><summary><span class="ru">Телефон: состояния иконки и обложки</span><span class="en">Phone: icon states and covers</span></summary><div class="in"><div class="row five"><figure><span class="chip was"><span class="ru">Обычная</span><span class="en">Default</span></span><a href="img/05-states-1.webp" target="_blank"><img src="img/05-states-1.webp" alt="Default" width="416" height="352"></a></figure><figure><span class="chip was"><span class="ru">Нажатая</span><span class="en">Pressed</span></span><a href="img/05-states-2.webp" target="_blank"><img src="img/05-states-2.webp" alt="Pressed" width="416" height="352"></a></figure><figure><span class="chip was"><span class="ru">Загружается</span><span class="en">Loading</span></span><a href="img/05-states-3.webp" target="_blank"><img src="img/05-states-3.webp" alt="Loading" width="416" height="352"></a></figure><figure><span class="chip was"><span class="ru">Обложка не пришла</span><span class="en">Cover failed</span></span><a href="img/05-states-4.webp" target="_blank"><img src="img/05-states-4.webp" alt="Cover failed" width="416" height="352"></a></figure></div><p class="ru sp">Берём готовую обложку игры и вырезаем круг. Проверено на 20 обложках, отдельный арт не нужен.</p><p class="en sp">We take the game’s existing cover and cut a circle. Checked on 20 covers, no extra art.</p><a href="img/06-covers.webp" target="_blank"><img src="img/06-covers.webp" alt="One crop rule on six covers" width="2384" height="792"></a></div></details><details><summary><span class="ru">Длинные подписи: хорватский и немецкий</span><span class="en">Long labels: Croatian and German</span></summary><div class="in"><div class="row three-f"><figure><a href="img/07-long-labels-1.webp" target="_blank"><img src="img/07-long-labels-1.webp" alt="Croatian" width="720" height="296"></a></figure><figure><a href="img/07-long-labels-2.webp" target="_blank"><img src="img/07-long-labels-2.webp" alt="German" width="720" height="296"></a></figure></div></div></details><details><summary><span class="ru">Остальные вопросы</span><span class="en">Other questions</span></summary><div class="in"><ol class="q"><li><b><span class="ru">Какая подпись под иконкой?</span><span class="en">What is the label under the icon?</span></b><div class="ans"><span class="ru">«Play». Название игры туда не помещается.</span><span class="en">“Play”. A game name does not fit there.</span></div></li><li><b><span class="ru">Видна ли иконка, пока игра открыта?</span><span class="en">Is the icon visible while a game is open?</span></b><div class="ans"><span class="ru">На телефоне скрыта вместе с меню, на десктопе остаётся.</span><span class="en">On the phone it is hidden with the menu; on desktop it stays.</span></div></li><li><b><span class="ru">На каких брендах запускаем?</span><span class="en">Which brands get it?</span></b><div class="ans"><span class="ru">Только BRAVO PLAY.</span><span class="en">BRAVO PLAY only.</span></div></li><li><b><span class="ru">Что делать с сезонным Break the Ice в нижнем меню?</span><span class="en">What happens to the seasonal Break the Ice item in the bottom menu?</span></b><div class="ans"><span class="ru">Убрать его до запуска игры. Вместе на узком экране не помещаются.</span><span class="en">Remove it before the game goes live. Both do not fit on a narrow screen.</span></div></li></ol></div></details></div>
-<div class="meta">BravoPlay · Teamwork 17664188 · 22.12.2026 · <span class="ru">черновик на согласование</span><span class="en">draft for approval</span></div>
+<section id="phone"><h2><span class="ru">Телефон: игра в центре нижнего меню</span><span class="en">Phone: the game in the middle of the bottom menu</span></h2>
+<p class="ru">Меню остаётся прежним по виду. Цифрами отмечено то, что из него уходит.</p><p class="en">The menu keeps its look. The numbers mark what leaves it.</p><ol class="rows"><li class=""><div class="lab"><b><span class="ru">Сейчас</span><span class="en">Today</span></b><p class="ru">Гость</p><p class="en">Guest</p></div><a href="img/v2-now-guest.webp" target="_blank"><img src="img/v2-now-guest.webp" alt="Today" width="1280" height="336"></a><div class="rem"><b><span class="ru">Четыре пункта.</span><span class="en">Four items.</span></b><p class="ru">Search и Sign In можно убрать.</p><p class="en">Search and Sign In can leave.</p></div></li><li class=""><div class="lab"><b><span class="ru">Сейчас</span><span class="en">Today</span></b><p class="ru">Игрок</p><p class="en">Logged in</p></div><a href="img/v2-now-player.webp" target="_blank"><img src="img/v2-now-player.webp" alt="Today" width="1280" height="336"></a><div class="rem"><b><span class="ru">Пять пунктов.</span><span class="en">Five items.</span></b><p class="ru">Справа вместо иконки аватар.</p><p class="en">An avatar on the right instead of an icon.</p></div></li><li class=""><div class="lab"><b><span class="ru">Если просто добавить игру</span><span class="en">If we just add the game</span></b></div><a href="img/v2-just-add.webp" target="_blank"><img src="img/v2-just-add.webp" alt="If we just add the game" width="1280" height="336"></a><div class="rem"><b><span class="ru">Пунктов шесть.</span><span class="en">Six items.</span></b><p class="ru">Подписи почти касаются друг друга.</p><p class="en">The labels almost touch each other.</p></div></li><li class="best"><div class="lab"><b><span class="ru">Предлагаю</span><span class="en">Proposal</span></b><p class="ru">Гость и игрок</p><p class="en">Guest and player</p></div><a href="img/v2-new.webp" target="_blank"><img src="img/v2-new.webp" alt="Proposal" width="1280" height="336"></a><div class="rem"><b><span class="ru">Четыре пункта и игра.</span><span class="en">Four items and the game.</span></b><p class="ru">Она вдвое крупнее соседей и у всех на одном месте.</p><p class="en">It is twice as large as its neighbours and in the same place for everyone.</p></div></li></ol><h3><span class="ru">Куда ушли три пункта</span><span class="en">Where the three items went</span></h3><ol class="went"><li><a href="img/v2-search.webp" target="_blank"><img src="img/v2-search.webp" alt="Search: to the slide-out menu" width="832" height="336"></a><div><i class="dot">1</i><div><b><span class="ru">Search: в выезжающее меню</span><span class="en">Search: to the slide-out menu</span></b><p class="ru">Он там уже стоит первым, но на телефоне скрыт. Нужно включить.</p><p class="en">It is already first there, but hidden on phones. It has to be switched on.</p></div></div></li><li><a href="img/v2-signin.webp" target="_blank"><img src="img/v2-signin.webp" alt="Sign In: to the header, next to Sign Up" width="832" height="336"></a><div><i class="dot">2</i><div><b><span class="ru">Sign In: в шапку, рядом с Sign Up</span><span class="en">Sign In: to the header, next to Sign Up</span></b><p class="ru">Эту кнопку нужно добавить в шапку.</p><p class="en">This button has to be added to the header.</p></div></div></li><li><a href="img/v2-profile.webp" target="_blank"><img src="img/v2-profile.webp" alt="Avatar: an ordinary Profile item" width="832" height="336"></a><div><i class="dot">3</i><div><b><span class="ru">Аватар: обычный пункт Profile</span><span class="en">Avatar: an ordinary Profile item</span></b><p class="ru">Такая же иконка, как у Slots и My Bonus.</p><p class="en">The same kind of icon as Slots and My Bonus.</p></div></div></li></ol></section>
+<section id="desktop"><h2><span class="ru">Десктоп: карточка в правом нижнем углу</span><span class="en">Desktop: a card in the bottom right corner</span></h2>
+<p class="ru">Видна на всех страницах. Шапку и меню не трогаем.</p><p class="en">Visible on every page. The header and the menu stay as they are.</p><div class="desk"><a href="img/14-desktop-card-games.webp" target="_blank"><img src="img/14-desktop-card-games.webp" alt="All Games page with the corner card" width="2200" height="1375"></a><a href="img/v2-desk-close.webp" target="_blank"><img src="img/v2-desk-close.webp" alt="The card enlarged" width="504" height="680"></a></div><ul class="notes"><li><b><span class="ru">Сверху: Our pick</span><span class="en">On top: Our pick</span></b><p class="ru">Эту игру выбрало казино.</p><p class="en">The casino chose this game.</p></li><li><b><span class="ru">Снизу: Play</span><span class="en">Below: Play</span></b><p class="ru">Запускает игру сразу. У гостя Play demo.</p><p class="en">Starts the game at once. Play demo for a guest.</p></li><li><b><span class="ru">Под карточкой: чат</span><span class="en">Under the card: chat</span></b><p class="ru">Его кнопка остаётся в углу, как сейчас.</p><p class="en">Its button stays in the corner, as today.</p></li></ul></section>
+<section id="approve"><h2><span class="ru">Что согласовать</span><span class="en">To approve</span></h2><ul class="ask"><li><b><span class="ru">Убрать Search и Sign In из нижнего меню</span><span class="en">Remove Search and Sign In from the bottom menu</span></b><span class="ru">Это отличие от задачи: там все пункты остаются.</span><span class="en">This differs from the task: there all items stay.</span></li><li><b><span class="ru">Показывать My Bonus и Profile и гостю</span><span class="en">Show My Bonus and Profile to a guest too</span></b><span class="ru">Нажатие откроет вход.</span><span class="en">A tap opens sign-in.</span></li><li><b><span class="ru">Поставить игру на десктопе карточкой в углу</span><span class="en">Place the game on desktop as a corner card</span></b><span class="ru">Место на десктопе в задаче не задано.</span><span class="en">The task leaves the desktop place open.</span></li></ul></section>
+<section id="details"><h2><span class="ru">Подробности</span><span class="en">Details</span></h2><details><summary><span class="ru">Экраны телефона целиком</span><span class="en">Full phone screens</span></summary><div class="in"><div class="row phones"><figure><span class="chip was"><span class="ru">Гость</span><span class="en">Guest</span></span><a href="img/03-phone-guest.webp" target="_blank"><img src="img/03-phone-guest.webp" alt="Guest" width="720" height="1440"></a></figure><figure><span class="chip was"><span class="ru">Игрок</span><span class="en">Logged in</span></span><a href="img/04-phone-loggedin.webp" target="_blank"><img src="img/04-phone-loggedin.webp" alt="Logged in" width="720" height="1440"></a></figure></div></div></details><details><summary><span class="ru">Как ещё можно показать игру в меню</span><span class="en">Other ways to show the game in the menu</span></summary><div class="in"><div class="row three-f"><figure><span class="chip now"><span class="ru">Круг над меню · предлагаю</span><span class="en">Circle over the bar · proposed</span></span><a href="img/02-options-1.webp" target="_blank"><img src="img/02-options-1.webp" alt="Circle over the bar · proposed" width="720" height="360"></a><figcaption><span class="ru">Крупно, лицо героя видно сразу.</span><span class="en">Large, the hero’s face reads at once.</span></figcaption></figure><figure><span class="chip was"><span class="ru">Плитка обложки</span><span class="en">Cover tile</span></span><a href="img/02-options-2.webp" target="_blank"><img src="img/02-options-2.webp" alt="Cover tile" width="720" height="360"></a><figcaption><span class="ru">Название превращается в шум, меню тяжелее.</span><span class="en">The title turns into noise and the bar gets heavier.</span></figcaption></figure><figure><span class="chip was"><span class="ru">Внутри меню</span><span class="en">Inside the bar</span></span><a href="img/02-options-3.webp" target="_blank"><img src="img/02-options-3.webp" alt="Inside the bar" width="720" height="360"></a><figcaption><span class="ru">Игра теряется, нет места для подписи.</span><span class="en">The game gets lost, no room for a label.</span></figcaption></figure></div></div></details><details><summary><span class="ru">Десктоп: главная, гость, состояния карточки</span><span class="en">Desktop: homepage, guest, card states</span></summary><div class="in"><a href="img/15-desktop-card-home.webp" target="_blank"><img src="img/15-desktop-card-home.webp" alt="Homepage, guest" width="2200" height="1375"></a><div class="sp"><a href="img/16-desktop-card-states.webp" target="_blank"><img src="img/16-desktop-card-states.webp" alt="Corner card states" width="2200" height="1636"></a></div></div></details><details><summary><span class="ru">Кто какую игру видит и что делает нажатие</span><span class="en">Who sees which game and what a tap does</span></summary><div class="in"><div class="chain"><b><span class="ru">Тег игрока</span><span class="en">Player tag</span></b><i>→</i><b><span class="ru">Лендинг</span><span class="en">Landing page</span></b><i>→</i><b><span class="ru">ГЕО</span><span class="en">GEO</span></b><i>→</i><b><span class="ru">Игра по умолчанию</span><span class="en">Default game</span></b></div><p class="ru">Берём первое совпадение, доступное посетителю. Игры и правила задаёт менеджер. Если недоступна и игра по умолчанию, ставим самую популярную.</p><p class="en">The first match available to the visitor wins. A manager sets the games and the rules. If the default game is unavailable too, the most popular one is shown.</p><p class="ru"><b>Игрок:</b> игра на реальные деньги. <b>Гость:</b> демо, а если демо нет, регистрация и потом та же игра.</p><p class="en"><b>Logged in:</b> the game for real money. <b>Guest:</b> the demo; with no demo, sign-up and then the same game.</p></div></details><details><summary><span class="ru">Телефон: состояния иконки и обложки</span><span class="en">Phone: icon states and covers</span></summary><div class="in"><div class="row five"><figure><span class="chip was"><span class="ru">Обычная</span><span class="en">Default</span></span><a href="img/05-states-1.webp" target="_blank"><img src="img/05-states-1.webp" alt="Default" width="416" height="352"></a></figure><figure><span class="chip was"><span class="ru">Нажатая</span><span class="en">Pressed</span></span><a href="img/05-states-2.webp" target="_blank"><img src="img/05-states-2.webp" alt="Pressed" width="416" height="352"></a></figure><figure><span class="chip was"><span class="ru">Загружается</span><span class="en">Loading</span></span><a href="img/05-states-3.webp" target="_blank"><img src="img/05-states-3.webp" alt="Loading" width="416" height="352"></a></figure><figure><span class="chip was"><span class="ru">Обложка не пришла</span><span class="en">Cover failed</span></span><a href="img/05-states-4.webp" target="_blank"><img src="img/05-states-4.webp" alt="Cover failed" width="416" height="352"></a></figure></div><p class="ru sp">Берём готовую обложку игры и вырезаем круг. Проверено на 20 обложках, отдельный арт не нужен.</p><p class="en sp">We take the game’s existing cover and cut a circle. Checked on 20 covers, no extra art.</p><a href="img/06-covers.webp" target="_blank"><img src="img/06-covers.webp" alt="One crop rule on six covers" width="2384" height="792"></a></div></details><details><summary><span class="ru">Длинные подписи: хорватский и немецкий</span><span class="en">Long labels: Croatian and German</span></summary><div class="in"><div class="row three-f"><figure><a href="img/07-long-labels-1.webp" target="_blank"><img src="img/07-long-labels-1.webp" alt="Croatian" width="720" height="296"></a></figure><figure><a href="img/07-long-labels-2.webp" target="_blank"><img src="img/07-long-labels-2.webp" alt="German" width="720" height="296"></a></figure></div></div></details><details><summary><span class="ru">Остальные вопросы</span><span class="en">Other questions</span></summary><div class="in"><ol class="q"><li><b><span class="ru">Какая подпись под иконкой?</span><span class="en">What is the label under the icon?</span></b><div class="ans"><span class="ru">«Play». Название игры туда не помещается.</span><span class="en">“Play”. A game name does not fit there.</span></div></li><li><b><span class="ru">Видна ли иконка, пока игра открыта?</span><span class="en">Is the icon visible while a game is open?</span></b><div class="ans"><span class="ru">На телефоне скрыта вместе с меню, на десктопе остаётся.</span><span class="en">On the phone it is hidden with the menu; on desktop it stays.</span></div></li><li><b><span class="ru">На каких брендах запускаем?</span><span class="en">Which brands get it?</span></b><div class="ans"><span class="ru">Только BRAVO PLAY.</span><span class="en">BRAVO PLAY only.</span></div></li><li><b><span class="ru">Что делать с сезонным Break the Ice в нижнем меню?</span><span class="en">What happens to the seasonal Break the Ice item in the bottom menu?</span></b><div class="ans"><span class="ru">Убрать его до запуска игры. Вместе на узком экране не помещаются.</span><span class="en">Remove it before the game goes live. Both do not fit on a narrow screen.</span></div></li></ol></div></details></section>
+<footer><a href="https://www.figma.com/design/SqBmJEBJKb2m9ztCcdiokY?node-id=48-3252">Figma</a><a href="https://digiprojectteam.eu.teamwork.com/app/tasks/17664188"><span class="ru">Задача в Teamwork</span><span class="en">Teamwork task</span></a><span>BravoPlay · Teamwork 17664188 · 22.12.2026 · <span class="ru">черновик на согласование</span><span class="en">draft for approval</span></span></footer>
 </div>
 <script>
 (function () {
@@ -110,7 +121,7 @@ figcaption { color:var(--mut); font-size:15px; margin-top:8px; }
     document.documentElement.lang = x;
     document.querySelectorAll(".lang button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.l === x); });
     try { localStorage.setItem("lang", x); } catch (e) {}
-    history.replaceState(null, "", "#" + x);
+    if (!location.hash || /^#(ru|en)$/.test(location.hash)) history.replaceState(null, "", "#" + x);
   }
   document.querySelectorAll(".lang button").forEach(function (b) { b.addEventListener("click", function () { set(b.dataset.l); }); });
   set(l);

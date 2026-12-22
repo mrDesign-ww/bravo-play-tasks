@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>BravoPlay · Indefinite block without self-unblock · TW 17656040</title>
+<style>
+:root { --fg:#141a21; --mut:#5d6775; --line:#e3e7ec; --soft:#f4f6f8; --g:#0b3d2c; --gt:#0f7a4f; --blue:#1d5fd1; --amber:#a15c00; --r:14px; }
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; font:15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; color:var(--fg); background:#fff; }
+html[lang=ru] .en, html[lang=en] .ru { display:none !important; }
+.wrap { max-width:1060px; margin:0 auto; padding:28px 20px 64px; }
+header { display:flex; justify-content:space-between; gap:16px; align-items:flex-start; flex-wrap:wrap; }
+h1 { font-size:26px; line-height:1.2; margin:0 0 6px; letter-spacing:-.01em; }
+.meta { color:var(--mut); font-size:13.5px; }
+.meta a { color:inherit; }
+.lang { display:inline-flex; border:1px solid var(--line); border-radius:999px; padding:3px; background:var(--soft); }
+.lang button { border:0; background:none; font:600 13px/1 inherit; font-family:inherit; padding:8px 14px; border-radius:999px; cursor:pointer; color:var(--mut); }
+.lang button[aria-pressed=true] { background:#fff; color:var(--fg); box-shadow:0 1px 3px rgba(0,0,0,.12); }
+.summary { margin:20px 0 8px; padding:18px 20px; border-radius:var(--r); background:var(--soft); display:grid; grid-template-columns:1fr auto; gap:18px; align-items:center; }
+.summary p { margin:0; font-size:15.5px; }
+.score { display:flex; gap:10px; flex-wrap:wrap; }
+.score div { text-align:center; padding:8px 14px; border-radius:12px; background:#fff; border:1px solid var(--line); min-width:92px; }
+.score b { display:block; font-size:22px; line-height:1.1; }
+.score small { font-size:12px; color:var(--mut); }
+h2 { font-size:19px; margin:34px 0 12px; }
+table { width:100%; border-collapse:collapse; font-size:14px; }
+td { padding:11px 10px; border-top:1px solid var(--line); vertical-align:top; }
+td:nth-child(2) { white-space:nowrap; }
+td.where { color:var(--mut); }
+tr.grp td { background:var(--soft); font-weight:650; font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:var(--mut); }
+.st { display:inline-block; font-size:12px; font-weight:650; padding:3px 10px; border-radius:999px; }
+.st.done { background:#e3f6ec; color:var(--gt); }
+.st.na { background:#eef1f4; color:var(--mut); }
+.st.dev { background:#e6eefc; color:var(--blue); }
+.st.open { background:#fff1dc; color:var(--amber); }
+.screen { border-top:1px solid var(--line); padding:22px 0 8px; }
+.screen h3 { font-size:17px; margin:0 0 8px; display:flex; gap:10px; align-items:center; }
+.n { display:inline-flex; width:26px; height:26px; border-radius:50%; background:var(--g); color:#fff; font-size:13px; align-items:center; justify-content:center; flex:none; }
+.screen ul { margin:0 0 14px; padding-left:20px; }
+.screen li { margin:3px 0; }
+.row { display:flex; flex-wrap:wrap; gap:18px; align-items:flex-start; }
+figure { margin:0; width:240px; }
+figure img { width:100%; height:auto; display:block; border-radius:12px; border:1px solid var(--line); }
+.chip { display:inline-block; font-size:12px; font-weight:650; padding:3px 10px; border-radius:999px; margin-bottom:7px; }
+.chip.was { background:#eef1f4; color:var(--mut); }
+.chip.now { background:var(--g); color:#d9fbe9; }
+.two { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+.box { padding:16px 18px; border-radius:var(--r); background:var(--soft); }
+.box h2 { margin:0 0 10px; font-size:17px; }
+.box ol, .box ul { margin:0; padding-left:20px; }
+.box li { margin:5px 0; }
+.box li b { font-weight:600; }
+.ans { color:var(--gt); margin-top:2px; }
+.wide img { width:100%; border-radius:12px; display:block; }
+.wide p { color:var(--mut); font-size:14px; margin:8px 0 0; }
+.links { margin-top:12px; font-size:14px; }
+.links a { color:var(--blue); margin-right:14px; }
+@media (max-width:760px) {
+  .summary, .two { grid-template-columns:1fr; }
+  figure { width:calc(50% - 9px); }
+  table, tbody, tr, td { display:block; }
+  tr { border-top:1px solid var(--line); padding:8px 0; }
+  td { border:0; padding:3px 0; }
+  tr.grp td { padding:8px 10px; }
+}
+</style></head><body><div class="wrap">
+<header>
+  <div>
+    <h1><span class="ru">Бессрочная блокировка игр без права снять её самому</span><span class="en">Indefinite game block the player cannot lift</span></h1>
+    <div class="meta">BravoPlay · <a href="https://digiprojectteam.eu.teamwork.com/app/tasks/17656040">Teamwork 17656040</a> · Figma «Responsible» · 21.12.2026</div>
+  </div>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-l="ru">RU</button><button type="button" data-l="en">EN</button></div>
+</header>
+
+<div class="summary">
+  <p><span class="ru">Игрок, выбирая блокировку <b>без срока</b>, может отметить «сам снять не смогу». Тогда после включения <b>кнопки Unblock нет нигде</b>. Без отметки всё работает как раньше. Все пункты задачи по дизайну закрыты: изменены 4 экрана и 4 компонента. Вопросы по текстам решены, дальше разработка.</span><span class="en">When choosing an <b>indefinite</b> block, the player can tick “I won’t be able to unblock myself”. Once active, <b>Unblock is gone everywhere</b>. Unchecked works as today. Every design item of the task is closed: 4 screens and 4 components changed. Copy questions are decided; next is development.</span></p>
+  <div class="score">
+    <div><b>10/10</b><small><span class="ru">пунктов дизайна закрыто</span><span class="en">design items closed</span></small></div>
+    <div><b>2</b><small><span class="ru">для бэкенда, в макетах учтены</span><span class="en">backend items, covered in UI</span></small></div>
+    <div><b>5/5</b><small><span class="ru">вопросов решено</span><span class="en">questions decided</span></small></div>
+  </div>
+</div>
+
+<h2><span class="ru">Пункты задачи</span><span class="en">Task checklist</span></h2>
+<table><tbody><tr class="grp"><td colspan="3"><span class="ru">Опыт игрока</span><span class="en">Player experience</span></td></tr><tr><td><span class="ru">Чекбокс только у варианта «без срока», по умолчанию выключен, текст из задачи.</span><span class="en">Checkbox only on the Indefinite option, unchecked by default, suggested copy.</span></td><td><span class="st done"><span class="ru">Готово</span><span class="en">Done</span></span></td><td class="where"><span class="ru">Экран 1. Добавлен в компонент выбора срока, поэтому стоит везде, где этот шаг.</span><span class="en">Screen 1. Added to the duration picker component, so it is on every copy of this step.</span></td></tr><tr><td><span class="ru">Отметка сбрасывается при смене срока.</span><span class="en">The choice clears when the duration changes.</span></td><td><span class="st done"><span class="ru">Готово</span><span class="en">Done</span></span></td><td class="where"><span class="ru">Поведение, отдельный экран не нужен: смена срока или возврат к выбору срока снимает отметку.</span><span class="en">Behaviour, no extra screen: changing the duration or going back to the duration step clears it.</span></td></tr><tr><td><span class="ru">С отметкой последствие повторяется на подтверждении.</span><span class="en">If checked, the confirmation repeats the consequence.</span></td><td><span class="st done"><span class="ru">Готово</span><span class="en">Done</span></span></td><td class="where"><span class="ru">Экран 2: строка «You won’t be able to unblock it».</span><span class="en">Screen 2: the line “You won’t be able to unblock it”.</span></td></tr><tr><td><span class="ru">30 минут ожидания, Block Now и Cancel Blocking без изменений.</span><span class="en">30-minute countdown, Block Now and Cancel Blocking unchanged.</span></td><td><span class="st done"><span class="ru">Готово</span><span class="en">Done</span></span></td><td class="where"><span class="ru">Экран ожидания не менялся.</span><span class="en">The pending screen is unchanged.</span></td></tr><tr><td><span class="ru">После включения вместо Unblock понятное пояснение: срока нет, снять самому нельзя.</span><span class="en">Once active, the self-unblock action becomes a clear explanation: no expiry, the player cannot lift it.</span></td><td><span class="st done"><span class="ru">Готово</span><span class="en">Done</span></span></td><td class="where"><span class="ru">Экраны 3 и 4: карточка на странице Responsible, плашка над сайтом, окно при запуске игры. Unblock нет нигде.</span><span class="en">Screens 3 and 4: the card on Responsible, the site strip, the game launch dialog. No Unblock anywhere.</span></td></tr><tr><td><span class="ru">Кнопка Contact Support через существующий чат; поддержка не снимает блокировку и не обещает этого.</span><span class="en">Contact Support via the existing chat; Support does not lift the block or promise to.</span></td><td><span class="st done"><span class="ru">Готово</span><span class="en">Done</span></span></td><td class="where"><span class="ru">Экран 3: кнопка открывает чат, рядом строка «Support can answer questions but can’t lift the block». Решено оставить (решение 1).</span><span class="en">Screen 3: the button opens the chat, next to the line “Support can answer questions but can’t lift the block”. Decided to keep it (decision 1).</span></td></tr><tr><td><span class="ru">Согласовать тексты подтверждения и заблокированного состояния.</span><span class="en">Agree the copy of the confirmation and the blocked state.</span></td><td><span class="st done"><span class="ru">Готово</span><span class="en">Done</span></span></td><td class="where"><span class="ru">Тексты согласованы (решения 2–4).</span><span class="en">Copy agreed (decisions 2–4).</span></td></tr><tr class="grp"><td colspan="3"><span class="ru">Критерии приёмки</span><span class="en">Acceptance criteria</span></td></tr><tr><td><span class="ru">1. Плановое включение и Block Now работают одинаково. Выбор хранится на сервере. Обновление страницы, другое устройство или старая версия клиента не возвращают Unblock.</span><span class="en">1. Scheduled activation and Block Now enforce the same. The choice is stored on the server; refresh, another device or an older client cannot restore self-unblock.</span></td><td><span class="st dev"><span class="ru">Для разработки</span><span class="en">For development</span></span></td><td class="where"><span class="ru">В макетах заблокированное состояние сделано отдельным вариантом карточки и плашки. Его показывают по данным с сервера. Оба пути приводят к одному экрану.</span><span class="en">In the designs the locked state is a separate variant of the card and the strip, shown from server data. Both paths end on the same screen.</span></td></tr><tr><td><span class="ru">2. Сервер отклоняет снятие, сокращение и замену такой блокировки, и она остаётся активной.</span><span class="en">2. The backend rejects self-unblock, shortening and replacing this block; it stays active.</span></td><td><span class="st dev"><span class="ru">Для разработки</span><span class="en">For development</span></span></td><td class="where"><span class="ru">В интерфейсе нет ни одной кнопки снять, сократить или заменить такую блокировку. На отказ сервера уже есть экран ошибки.</span><span class="en">The UI has no control to lift, shorten or replace this block. A server refusal uses the existing error state.</span></td></tr><tr><td><span class="ru">3. Без отметки или если её сняли до подтверждения: блокировку без срока можно подтвердить, после включения Unblock есть и работает.</span><span class="en">3. Unchecked, or checked and cleared before confirming: the indefinite block can be confirmed; once active, Unblock is visible and works.</span></td><td><span class="st done"><span class="ru">Готово</span><span class="en">Done</span></span></td><td class="where"><span class="ru">Путь без отметки не изменился. Кадры «Было» на экранах 2 и 3 и есть этот путь.</span><span class="en">The unchecked path is unchanged. The “Before” frames of screens 2 and 3 show it.</span></td></tr><tr><td><span class="ru">4. Отмена во время ожидания работает и не переносит отметку в новый поток. Временные, неотмеченные и уже существующие блокировки работают как сейчас.</span><span class="en">4. Pending cancellation works and does not carry the choice into a new flow. Temporary, unchecked and existing blocks keep today’s behaviour.</span></td><td><span class="st done"><span class="ru">Готово</span><span class="en">Done</span></span></td><td class="where"><span class="ru">Экраны ожидания и отмены не менялись. Новый поток всегда начинается с выключенной отметки.</span><span class="en">Pending and cancel screens are unchanged. A new flow always starts unchecked.</span></td></tr><tr><td><span class="ru">5. Бренды, права админов и другие ограничения не меняются.</span><span class="en">5. Brand scope, admin permissions and other restrictions stay unchanged.</span></td><td><span class="st na"><span class="ru">Без изменений</span><span class="en">No change needed</span></span></td><td class="where"><span class="ru">Другие экраны не трогали, это проверено автоматически.</span><span class="en">No other screen was touched (checked automatically).</span></td></tr></tbody></table>
+
+<h2><span class="ru">Что изменено в макетах</span><span class="en">What changed in the designs</span></h2>
+<section class="screen"><h3><span class="n">1</span><span class="ru">Шаг «без срока»</span><span class="en">Indefinite step</span></h3><ul><li><span class="ru">Добавлен чекбокс из дизайн-системы, по умолчанию выключен.</span><span class="en">Design system checkbox added, unchecked by default.</span></li><li><span class="ru">Подзаголовок «It stays on until you unblock it» заменён на «Starts 30 minutes after you confirm»: старый обещал, что снять можно всегда.</span><span class="en">Subtitle “It stays on until you unblock it” is now “Starts 30 minutes after you confirm”: the old one promised the player can always lift it.</span></li></ul><div class="row"><figure><span class="chip was"><span class="ru">Было</span><span class="en">Before</span></span><img src="img/m18-before.png" alt="Before" width="320"></figure><figure><span class="chip now"><span class="ru">Стало · не отмечено</span><span class="en">After · unchecked</span></span><img src="img/m18-after-unticked.png" alt="After · unchecked" width="320"></figure><figure><span class="chip now"><span class="ru">Стало · отмечено</span><span class="en">After · checked</span></span><img src="img/m18-after-ticked.png" alt="After · checked" width="320"></figure></div></section><section class="screen"><h3><span class="n">2</span><span class="ru">Подтверждение</span><span class="en">Confirmation</span></h3><ul><li><span class="ru">Если отмечено, строка «Ends only when you unblock it» заменяется на «You won’t be able to unblock it» с иконкой замка. Остальное как было.</span><span class="en">If checked, the line “Ends only when you unblock it” becomes “You won’t be able to unblock it” with a lock icon. Everything else stays.</span></li></ul><div class="row"><figure><span class="chip was"><span class="ru">Было</span><span class="en">Before</span></span><img src="img/m19b-before.png" alt="Before" width="320"></figure><figure><span class="chip now"><span class="ru">Стало · с отметкой</span><span class="en">After · checked</span></span><img src="img/m19b-after.png" alt="After · checked" width="320"></figure></div></section><section class="screen"><h3><span class="n">3</span><span class="ru">Активная блокировка, страница Responsible</span><span class="en">Active block, Responsible page</span></h3><ul><li><span class="ru">Unblock убран из карточки и из плашки над сайтом. В плашке вместо него «Manage block».</span><span class="en">No Unblock on the card or the site strip; the strip shows “Manage block” instead.</span></li><li><span class="ru">Пояснение «You can’t unblock it yourself» и строка «Support can answer questions but can’t lift the block».</span><span class="en">Explanation “You can’t unblock it yourself” and the line “Support can answer questions but can’t lift the block”.</span></li><li><span class="ru">Кнопка Contact Support открывает существующий чат.</span><span class="en">Contact Support opens the existing chat.</span></li></ul><div class="row"><figure><span class="chip was"><span class="ru">Было</span><span class="en">Before</span></span><img src="img/m23-before.png" alt="Before" width="320"></figure><figure><span class="chip now"><span class="ru">Стало · с отметкой</span><span class="en">After · checked</span></span><img src="img/m23-after.png" alt="After · checked" width="320"></figure></div></section><section class="screen"><h3><span class="n">4</span><span class="ru">Попытка запустить игру</span><span class="en">Game launch while blocked</span></h3><ul><li><span class="ru">Окно не менялось. В плашке над сайтом «Unblock Games» заменена на «Manage block», как и кнопка в окне.</span><span class="en">Same dialog; the site strip shows “Manage block” instead of “Unblock Games”, like the dialog button.</span></li></ul><div class="row"><figure><span class="chip was"><span class="ru">Было</span><span class="en">Before</span></span><img src="img/p3-04-before.png" alt="Before" width="320"></figure><figure><span class="chip now"><span class="ru">Стало · с отметкой</span><span class="en">After · checked</span></span><img src="img/p3-04-after.png" alt="After · checked" width="320"></figure></div></section>
+
+<h2><span class="ru">Где в Figma</span><span class="en">Where in Figma</span></h2>
+<figure class="wide" style="width:100%"><img src="img/figma-row-320.png" alt="Figma row 320">
+<p><span class="ru">Ряд 320 в Figma. Зелёные секции = изменено, серое = не трогали. Так же размечены 1440, экран запуска игры и 4 компонента: выбор срока, подтверждение, карточка статуса, плашка над сайтом.</span><span class="en">The 320 row in Figma. Green sections = changed, grey = untouched. The 1440 row, the game launch screen and 4 components (duration picker, confirmation, status card, site strip) are marked the same way.</span></p></figure>
+<div class="links"><a href="https://www.figma.com/design/OyYDoFNyzQ7TcOYp6nX5jd/Responsible?node-id=878-40848"><span class="ru">Поток 320 и 1440</span><span class="en">Flow 320 and 1440</span></a><a href="https://www.figma.com/design/OyYDoFNyzQ7TcOYp6nX5jd/Responsible?node-id=885-86919"><span class="ru">Экран запуска игры</span><span class="en">Game launch screen</span></a><a href="https://www.figma.com/design/OyYDoFNyzQ7TcOYp6nX5jd/Responsible?node-id=794-25816">Section 1</a></div>
+
+<div class="two" style="margin-top:30px">
+  <div class="box"><h2><span class="ru">Заметки для разработки</span><span class="en">Notes for development</span></h2><ul><li><span class="ru">Чекбокс нажимается всей строкой, область нажатия не меньше 44 px.</span><span class="en">The whole checkbox row is clickable, hit area at least 44 px.</span></li><li><span class="ru">Отметку сбрасывает снятие галочки, смена срока или возврат к выбору срока. Если вернуться с подтверждения на шаг «без срока», отметка сохраняется.</span><span class="en">Unchecking, changing the duration or going back to the duration step clears the choice. Going back from the confirmation to the Indefinite step keeps it.</span></li><li><span class="ru">Вариант без Unblock показывается по данным с сервера, а не по памяти клиента.</span><span class="en">The no-Unblock state comes from server data, not from client memory.</span></li><li><span class="ru">Contact Support открывает существующий чат.</span><span class="en">Contact Support opens the existing chat.</span></li><li><span class="ru">Экраны 1–3 есть на 320 и 1440, экран 4 только на 320 (как и исходный экран).</span><span class="en">Screens 1–3 exist at 320 and 1440, screen 4 at 320 only (as its source screen).</span></li></ul></div>
+  <div class="box"><h2><span class="ru">Решения по вопросам</span><span class="en">Decisions</span></h2><ol><li><b><span class="ru">Оставляем ли кнопку Contact Support и строку «Support can answer questions but can’t lift the block»?</span><span class="en">Do we keep Contact Support and the line “Support can answer questions but can’t lift the block”?</span></b><div class="ans"><span class="ru">Да, оставляем. Админы всегда могут снять блокировку, но игроку этого не обещаем.</span><span class="en">Yes, keep both. Admins can always lift a block, but the player is not promised that.</span></div></li><li><b><span class="ru">Карточка, с которой начинается блокировка, говорит «…can remove it yourself at any time». Меняем текст?</span><span class="en">The entry card says “…can remove it yourself at any time”. Change it?</span></b><div class="ans"><span class="ru">Нет, не меняем. Большинство игроков не хочет настоящей блокировки, а блокировку без права снять самому мы специально делаем как можно сложнее.</span><span class="en">No. Most players do not want a real block, and we deliberately make the block without self-unblock as hard to reach as possible.</span></div></li><li><b><span class="ru">Подходят ли тексты «Starts 30 minutes after you confirm.» и «You won’t be able to unblock it»?</span><span class="en">Is the copy OK: “Starts 30 minutes after you confirm.” and “You won’t be able to unblock it”?</span></b><div class="ans"><span class="ru">Да.</span><span class="en">Yes.</span></div></li><li><b><span class="ru">Какое слово на кнопке: «Manage» или «Manage block»?</span><span class="en">Which button word: “Manage” or “Manage block”?</span></b><div class="ans"><span class="ru">«Manage block». В плашке над сайтом исправлено.</span><span class="en">“Manage block”. The site strip is updated.</span></div></li><li><b><span class="ru">Нужно ли на экране ожидания (30 минут) предупреждать, что снять блокировку будет нельзя?</span><span class="en">Should the 30-minute pending screen warn that the block cannot be lifted?</span></b><div class="ans"><span class="ru">Нет. Пока идут 30 минут, игрок может отменить блокировку. Снять её нельзя только после того, как она началась. Экран ожидания не меняется.</span><span class="en">No. During the 30 minutes the player can still cancel; only once the block starts can it not be lifted. The pending screen stays as is.</span></div></li></ol></div>
+</div>
+</div>
+<script>
+(function () {
+  var h = location.hash.slice(1), s = null;
+  try { s = localStorage.getItem("lang"); } catch (e) {}
+  var nav = (navigator.language || "").toLowerCase();
+  var l = (h === "ru" || h === "en") ? h : (s || (/^(ru|uk)/.test(nav) ? "ru" : "en"));
+  function set(x) {
+    document.documentElement.lang = x;
+    document.querySelectorAll(".lang button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.l === x); });
+    try { localStorage.setItem("lang", x); } catch (e) {}
+    history.replaceState(null, "", "#" + x);
+  }
+  document.querySelectorAll(".lang button").forEach(function (b) { b.addEventListener("click", function () { set(b.dataset.l); }); });
+  set(l);
+})();
+</script>
+</body></html>

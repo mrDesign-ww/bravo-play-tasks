@@ -11,7 +11,7 @@ fi
 git diff --cached --quiet || git commit -q -m "$msg" -m "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"
 git push -q origin main
 sha=$(git rev-parse HEAD)
-for _ in $(seq 1 18); do
+for _ in $(seq 1 12); do
   s=$(gh api repos/{owner}/{repo}/pages/builds/latest --jq '.commit+" "+.status' 2>/dev/null || true)
   [ "$s" = "$sha built" ] && { echo "live: $(gh api repos/{owner}/{repo}/pages --jq .html_url)"; exit 0; }
   sleep 5
